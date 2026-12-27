@@ -1,0 +1,707 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Ditto_Language_File Version = "1" Author = "Scott Brogden" Notes = "Arabic translation" LanguageCode = "arb">
+	<Ditto_Right_Click_Menu>
+		<Item English_Text = "Groups" ID = "-1">المجموعات</Item>
+		<Item English_Text = "New Group	Ctrl-F7" ID = "32811">مجموعة جديدة	Ctrl-F7</Item>
+		<Item English_Text = "New Group Selection	F7" ID = "32812">مجموعة تحديد جديدة	F7</Item>
+		<Item English_Text = "Move to Group" ID = "32840">نقل إلى مجموعة</Item>
+		<Item English_Text = "Quick Options" ID = "-1">خيارات سريعة</Item>
+		<Item English_Text = "Lines Per Clip" ID = "-1">عدد الأسطر لكل مقطع</Item>
+		<Item English_Text = "1" ID = "32807"></Item>
+		<Item English_Text = "2" ID = "32786"></Item>
+		<Item English_Text = "3" ID = "32787"></Item>
+		<Item English_Text = "4" ID = "32788"></Item>
+		<Item English_Text = "5" ID = "32789"></Item>
+		<Item English_Text = "Transparency" ID = "-1">الشفافية</Item>
+		<Item English_Text = "None" ID = "32800">بدون</Item>
+		<Item English_Text = "5 " ID = "32808"></Item>
+		<Item English_Text = "10 " ID = "32792"></Item>
+		<Item English_Text = "15 " ID = "32794"></Item>
+		<Item English_Text = "20 " ID = "32796"></Item>
+		<Item English_Text = "25 " ID = "32798"></Item>
+		<Item English_Text = "30 " ID = "32799"></Item>
+		<Item English_Text = "35 " ID = "32950"></Item>
+		<Item English_Text = "40 " ID = "32790"></Item>
+		<Item English_Text = "Positioning" ID = "-1">تحديد الموضع</Item>
+		<Item English_Text = "At Caret" ID = "32802">عند مؤشر الكتابة</Item>
+		<Item English_Text = "At Cursor" ID = "32803">عند المؤشر</Item>
+		<Item English_Text = "At Previous Position" ID = "32804">عند الموضع السابق</Item>
+		<Item English_Text = "First Ten Hot Keys" ID = "-1">أول عشرة اختصارات</Item>
+		<Item English_Text = "Use Ctrl - Num" ID = "32777">استخدام Ctrl - Num</Item>
+		<Item English_Text = "Show Hot Key Text" ID = "32778">إظهار نص الاختصار</Item>
+		<Item English_Text = "View Caption Bar On" ID = "-1">إظهار شريط العنوان</Item>
+		<Item English_Text = "Top" ID = "32783">أعلى</Item>
+		<Item English_Text = "Right" ID = "32780">اليمين</Item>
+		<Item English_Text = "Bottom" ID = "32781">الأسفل</Item>
+		<Item English_Text = "Left" ID = "32782">اليسار</Item>
+		<Item English_Text = "Order" ID = "-1">الترتيب</Item>
+		<Item English_Text = "Ascending (Latest on the Top)" ID = "32795">تصاعدي (الأحدث في الأعلى)</Item>
+		<Item English_Text = "Descending (Latest on the Bottom)" ID = "32797">تنازلي (الأحدث في الأسفل)</Item>
+		<Item English_Text = "Double Clicking on Caption" ID = "-1">النقر المزدوج على شريط العنوان</Item>
+		<Item English_Text = "Toggles Always on Top" ID = "32814">تبديل بقاء النافذة في المقدمة</Item>
+		<Item English_Text = "Rolls-up Window" ID = "32815">طي النافذة</Item>
+		<Item English_Text = "Toggles Always Show Description" ID = "32816">تبديل إظهار الوصف دائمًا</Item>
+		<Item English_Text = "Always on Top" ID = "32784">دائمًا في المقدمة</Item>
+		<Item English_Text = "Auto Roll-up" ID = "32791">طي تلقائي</Item>
+		<Item English_Text = "Always Show Description" ID = "32813">إظهار الوصف دائمًا</Item>
+		<Item English_Text = "Prompt For New Group Names" ID = "32817">طلب أسماء المجموعات الجديدة</Item>
+		<Item English_Text = "Select Font" ID = "32844">تحديد الخط</Item>
+		<Item English_Text = "Show Thumbnails" ID = "32845">إظهار الصور المصغرة</Item>
+		<Item English_Text = "Draw RTF Text" ID = "32846">عرض نص RTF</Item>
+		<Item English_Text = "Paste Clip after selection" ID = "32847">لصق المقطع بعد التحديد</Item>
+		<Item English_Text = "Find As You Type" ID = "32848">البحث أثناء الكتابة</Item>
+		<Item English_Text = "Ensure Entire Window Is Visible" ID = "32849">ضمان ظهور النافذة بالكامل</Item>
+		<Item English_Text = "Show Clips That are in Groups in Main List" ID = "32850">إظهار المقاطع الموجودة في المجموعات في القائمة الرئيسية</Item>
+		<Item English_Text = "Send To" ID = "-1">إرسال إلى</Item>
+		<Item English_Text = "(192.168.1.101) - same computer" ID = "32824">(192.168.1.101) - نفس الكمبيوتر</Item>
+		<Item English_Text = "View Full Description	F3" ID = "32793">عرض الوصف الكامل	F3</Item>
+		<Item English_Text = "View Groups" ID = "32819">عرض المجموعات</Item>
+		<Item English_Text = "Paste Plain Text Only	Shift-Enter" ID = "32841">لصق النص العادي فقط	Shift-Enter</Item>
+		<Item English_Text = "Paste HTML as Plain Text" ID = "32851">لصق HTML كنص عادي</Item>
+		<Item English_Text = "Delete Entry" ID = "32801">حذف الإدخال</Item>
+		<Item English_Text = "Properties" ID = "32776">الخصائص</Item>
+		<Item English_Text = "Quick Properties" ID = "-1">خصائص سريعة</Item>
+		<Item English_Text = "Never Auto Delete" ID = "32820">عدم الحذف التلقائي أبدًا</Item>
+		<Item English_Text = "Auto Delete" ID = "32821">الحذف التلقائي</Item>
+		<Item English_Text = "Remove Hot Key" ID = "32822">إزالة الاختصار</Item>
+		<Item English_Text = "Options..." ID = "32805">خيارات...</Item>
+		<Item English_Text = "Help" ID = "32842">المساعدة</Item>
+		<Item English_Text = "Disconnect from Clipboard" ID = "32775">قطع الاتصال بالحافظة</Item>
+		<Item English_Text = "Exit Program" ID = "32806">إنهاء البرنامج</Item>
+		
+		//New strings added in 3.6 6-9-06
+		<Item English_Text = "Prompt to Delete Clip" ID = "32852">التأكيد قبل حذف المقطع</Item>	
+		<Item English_Text = "Import Clip(s)" ID = "32855">استيراد المقاطع</Item>
+		<Item English_Text = "Export Clip(s)" ID = "32853">تصدير المقاطع</Item>
+		<Item English_Text = "Remove Quick Paste" ID = "32856">إزالة اللصق السريع</Item>	
+		<Item English_Text = "Edit Clip" ID = "32860">تحرير المقطع</Item>
+		<Item English_Text = "New Clip" ID = "32867">مقطع جديد</Item>	
+		
+		//Added 1/10/15
+		<Item English_Text = "Compare" ID = "-1">مقارنة</Item>	
+		<Item English_Text = "Select Left Text" ID = "32893">تحديد النص الأيسر</Item>	
+		<Item English_Text = "Select Right Text And Compare Against Left" ID = "32894">تحديد النص الأيمن ومقارنته بالأيسر</Item>	
+		<Item English_Text = "Compare" ID = "32895">مقارنة</Item>
+		<Item English_Text = "Elevated privileges to paste into elevated apps" ID = "32881">صلاحيات مرتفعة للّصق في التطبيقات المرتفعة الصلاحيات</Item>
+		<Item English_Text = "Show In Taskbar" ID = "32885">إظهار في شريط المهام</Item>
+		<Item English_Text = "Sticky Clips" ID = "-1">المقاطع الثابتة</Item>	
+		<Item English_Text = "Make Top Sticky Clip" ID = "32878">جعل المقطع العلوي ثابتًا</Item>	
+		<Item English_Text = "Make Last Sticky Clip" ID = "32879">جعل آخر مقطع ثابتًا</Item>	
+		<Item English_Text = "Remove Sticky Setting" ID = "32880">إزالة إعداد الثبات</Item>
+		<Item English_Text = "Import/Export" ID = "-1">استيراد/تصدير</Item>	
+		<Item English_Text = "View as QRCode" ID = "32887">العرض كرمز QR</Item>	
+		<Item English_Text = "Export Clip(s) to Text File" ID = "32889">تصدير المقاطع إلى ملف نصي</Item>	
+		
+		//Added 12/17/16
+		<Item English_Text = "Special Paste" ID = "-1">لصق خاص</Item>			
+		<Item English_Text = "UPPER CASE" ID = "32912">حروف كبيرة</Item>	
+		<Item English_Text = "lower case" ID = "32913">حروف صغيرة</Item>	
+		<Item English_Text = "Capitalize Case" ID = "32914">تكبير الأحرف الأولى</Item>	
+		<Item English_Text = "Sentence case" ID = "32915">حالة الجملة</Item>	
+		<Item English_Text = "Remove Line Feeds" ID = "32916">إزالة فواصل الأسطر</Item>	
+		<Item English_Text = "Paste + One Line Feed" ID = "32918">لصق + سطر جديد واحد</Item>	
+		<Item English_Text = "Paste + Two Line Feeds" ID = "32919">لصق + سطرين جديدين</Item>	
+		<Item English_Text = "Paste + Current Time" ID = "32927">لصق + الوقت الحالي</Item>	
+		<Item English_Text = "Typoglycemia" ID = "32922">Typoglycemia</Item>	
+		<Item English_Text = "Filter On" ID = "-1">تفعيل التصفية</Item>			
+		<Item English_Text = "Toggle Last Group Toggle" ID = "32925">تبديل آخر مجموعة</Item>			
+		<Item English_Text = "Clip Order" ID = "-1">ترتيب المقاطع</Item>			
+		<Item English_Text = "Move To Top" ID = "32908">نقل إلى الأعلى</Item>	
+		<Item English_Text = "Move Up" ID = "32906">نقل للأعلى</Item>	
+		<Item English_Text = "Move Down" ID = "32907">نقل للأسفل</Item>			
+		<Item English_Text = "Export Clip(s) to Image File" ID = "32902">تصدير المقاطع إلى ملف صورة</Item>	
+		<Item English_Text = "Export to Google Translate" ID = "32900">تصدير إلى Google Translate</Item>	
+		
+		<Item English_Text = "Search Options" ID = "-1">خيارات البحث</Item>	
+		<Item English_Text = "Search Description" ID = "32873">البحث في الوصف</Item>	
+		<Item English_Text = "Search Full Text" ID = "32874">البحث في النص الكامل</Item>	
+		<Item English_Text = "Search Quick Paste" ID = "32875">البحث في اللصق السريع</Item>	
+		<Item English_Text = "Contains Text Search" ID = "32876">البحث بالنص الموجود</Item>	
+		<Item English_Text = "Regular Expression Search" ID = "32899">البحث بالتعبيرات النمطية</Item>	
+		<Item English_Text = "Wildcard Search" ID = "32903">البحث بالنمط العام</Item>	
+		<Item English_Text = "Show text for first ten copy hot keys" ID = "32923">إظهار نص أول عشرة اختصارات نسخ</Item>	
+		<Item English_Text = "Show indicator a clip has been pasted" ID = "32924">إظهار مؤشر عند لصق مقطع</Item>	
+		<Item English_Text = "Global Hot Keys" ID = "32933">اختصارات عامة</Item>	
+		<Item English_Text = "Delete Clip Data" ID = "32934">حذف بيانات المقاطع</Item>	
+		<Item English_Text = "Import Clip(s)" ID = "32935">استيراد المقاطع</Item>	
+		<Item English_Text = "New Clip" ID = "32937">مقطع جديد</Item>	
+		<Item English_Text = "Save Current Clipboard" ID = "32905">حفظ الحافظة الحالية</Item>	
+		<Item English_Text = "Import" ID = "">استيراد</Item>	
+		
+		<Item English_Text = "Show Startup Message" ID = "32959">إظهار رسالة بدء التشغيل</Item>
+		<Item English_Text = "Filter On Selected Clip" ID = "32910">تصفية حسب المقطع المحدد</Item>		
+		<Item English_Text = "Invert Case" ID = "32958">عكس حالة الأحرف</Item>
+		<Item English_Text = "Trim White Space" ID = "32946">إزالة المسافات الزائدة</Item>
+		<Item English_Text = "Slugify" ID = " 32954">Slugify</Item>		
+		<Item English_Text = "Paste, Don't Change Clip Order" ID = " 32945">لصق دون تغيير ترتيب المقاطع</Item>		
+		<Item English_Text = "Gmail, Content In Body" ID = "32952">Gmail، المحتوى في نص الرسالة</Item>
+		<Item English_Text = "EMail, Clip Export As Attachment" ID = "32953">بريد إلكتروني، تصدير المقطع كمرفق</Item>
+		<Item English_Text = "EMail, Content As Attachment" ID = "32956">بريد إلكتروني، المحتوى كمرفق</Item>
+		<Item English_Text = "EMail, Content In Body" ID = "32951">بريد إلكتروني، المحتوى في نص الرسالة</Item>		
+		<Item English_Text = "Import File Contents From CF_HDROP" ID = "32941">استيراد محتويات الملفات من CF_HDROP</Item>		
+		<Item English_Text = "Move To Last" ID = "32943">نقل إلى النهاية</Item>		
+		
+		<Item English_Text = "Increase" ID = "32947">زيادة</Item>
+		<Item English_Text = "Decrease" ID = "32948">تقليل</Item>
+		<Item English_Text = "Toggle Enabled" ID = "32949">تبديل التفعيل</Item>		
+		
+		<Item English_Text = "Backup Database" ID = "32962">نسخ قاعدة البيانات احتياطيًا</Item>
+		<Item English_Text = "Restore Dastabase" ID = "32964">استعادة قاعدة البيانات</Item>		
+		
+		<Item English_Text = "Delete All Non Used Clips" ID = "32968">حذف جميع المقاطع غير المستخدمة</Item>				
+		
+		<Item English_Text = "CamelCase" ID = "32971">CamelCase</Item>
+		<Item English_Text = "Multiple Images Horizontally" ID = "32976">صور متعددة أفقيًا</Item>
+		<Item English_Text = "Multiple Images Vertically" ID = "32978">صور متعددة عموديًا</Item>
+		<Item English_Text = "Ascii Text Only" ID = "32979">نص Ascii فقط</Item>
+		<Item English_Text = "Replace Top Sticky Clip" ID = "32938">استبدال المقطع الثابت العلوي</Item>
+		<Item English_Text = "Set Drag File Name" ID = "32970">تحديد اسم ملف السحب</Item>		
+		
+		//Added 9/4/25 for description window right click menu
+		<Item English_Text = "Remember window position" ID = "32882">تذكر موضع النافذة</Item>
+		<Item English_Text = "Size window to content" ID = "32883">حجم النافذة حسب المحتوى</Item>
+		<Item English_Text = "Scale images to fit window" ID = "32884">تحجيم الصور لتناسب النافذة</Item>
+		<Item English_Text = "Hide description window on mouse clip selection" ID = "32926">إخفاء نافذة الوصف عند تحديد المقاطع بالماوس</Item>
+		<Item English_Text = "Wrap Text" ID = "32928">التفاف النص</Item>
+		<Item English_Text = "Always on top" ID = "32942">دائمًا في المقدمة</Item>
+		<Item English_Text = "View as Text" ID = "32972">العرض كنص</Item>
+		<Item English_Text = "View as RTF" ID = "32973">العرض كـ RTF</Item>
+		<Item English_Text = "View as HTML" ID = "32974">العرض كـ HTML</Item>
+		<Item English_Text = "View as Image" ID = "32975">العرض كصورة</Item>		
+		
+	</Ditto_Right_Click_Menu>
+	<Ditto_Clip_Properties>
+		<Item English_Text = "Hot Key" ID = "2039">اختصار</Item>
+		<Item English_Text = "Date" ID = "2040">التاريخ</Item>
+		<Item English_Text = "Never Auto Delete" ID = "1025">عدم الحذف التلقائي أبدًا</Item>
+		<Item English_Text = "Move To Group" ID = "2041">نقل إلى مجموعة</Item>
+		<Item English_Text = "Item Title" ID = "2042">عنوان العنصر</Item>
+		<Item English_Text = "Copy Formats" ID = "2029">نسخ التنسيقات</Item>
+		<Item English_Text = "Delete" ID = "1021">حذف</Item>
+		<Item English_Text = "OK" ID = "1">موافق</Item>
+		<Item English_Text = "Cancel" ID = "2">إلغاء</Item>
+		<Item English_Text = "Copy Properties" ID = "-1">نسخ الخصائص</Item>		
+		
+		//Added 1/10/15
+		<Item English_Text = "Hotkey available globally" ID = "1026">اختصار متاح عالميًا</Item>
+		<Item English_Text = "Last Used" ID = "2043">آخر استخدام</Item>
+		<Item English_Text = "Quick Paste Text" ID = "2125">نص اللصق السريع</Item>
+		<Item English_Text = "Selected format MD5" ID = "2167">MD5 للتنسيق المحدد</Item>				
+				
+	</Ditto_Clip_Properties>
+	<Ditto_Options_General>
+		<Item English_Text = "Start Ditto on System Startup" ID = "2004">تشغيل Ditto عند بدء التشغيل</Item>
+		<Item English_Text = "Display Icon in System Tray" ID = "2003">إظهار الأيقونة في صينية النظام</Item>
+		<Item English_Text = "Maximum Number of Saved Copies" ID = "2008">الحد الأقصى للنسخ المحفوظة</Item>
+		<Item English_Text = "Paste Entries Expire after" ID = "2009">تنتهي صلاحية الإدخالات بعد</Item>
+		<Item English_Text = "Days" ID = "2043">أيام</Item>
+		<Item English_Text = "Compact and Repair" ID = "1028">الضغط والإصلاح</Item>
+		<Item English_Text = "Check Now" ID = "1030">فحص الآن</Item>
+		<Item English_Text = "Allow Duplicates" ID = "1037">السماح بالنسخ المكررة</Item>
+		<Item English_Text = "Update Clip Order On Paste" ID = "1038">تحديث ترتيب المقاطع عند اللصق</Item>
+		<Item English_Text = "Save Multi-Pastes" ID = "1039">حفظ اللصقات المتعددة</Item>
+		<Item English_Text = "Hide Ditto on Hot Key if Ditto is Visible" ID = "1040">إخفاء Ditto عند الضغط على الاختصار إذا كان مرئيًا</Item>
+		<Item English_Text = "Amount of text to save for description" ID = "2044">كمية النص المحفوظة للوصف</Item>
+		<Item English_Text = "On copy play the sound" ID = "2045">تشغيل الصوت عند النسخ</Item>
+		<Item English_Text = "Play" ID = "2034">تشغيل</Item>
+		<Item English_Text = "Paste Clip in active window after selection" ID = "1041">لصق المقطع في النافذة النشطة بعد التحديد</Item>
+		<Item English_Text = "Maximum Clip Size (in Bytes)" ID = "2046">الحد الأقصى لحجم المقطع (بالبايت)</Item>
+		<Item English_Text = "(Leave blank for no limit)" ID = "2047">(اتركه فارغًا لعدم وجود حد)</Item>
+		<Item English_Text = "Set Database Path" ID = "1034">تحديد مسار قاعدة البيانات</Item>
+		<Item English_Text = "Language" ID = "2069">اللغة</Item>
+		<Item English_Text = "Ignore copies that occur X milliseconds from the last copy (1000 ms = 1 sec)" ID = "2072">تجاهل النسخ التي تحدث خلال X مللي ثانية من النسخ الأخير (1000 مللي ثانية = 1 ثانية)</Item>
+		<Item English_Text = "About Language" ID = "2073">حول اللغة</Item>
+		<Item English_Text = "Ensure Ditto is always connected to the clipboard" ID = "1042">ضمان اتصال Ditto بالحافظة دائمًا</Item>
+		<Item English_Text = "General" ID = "-1" PropertyPage = "true">عام</Item>
+		<Item English_Text = "Multi-Paste clip separator ([LF] = line feed)" ID = "2090">فاصل مقاطع اللصق المتعدد ([LF] = سطر جديد)</Item>		
+		
+		//New item added 3/1/11
+		<Item English_Text = "Accepted Copy Applications (separate by ;)" ID = "2098">تطبيقات النسخ المقبولة (افصل بـ ;)</Item>
+		<Item English_Text = "Include" ID = "2095">تضمين</Item>
+		<Item English_Text = "Exclude" ID = "2096">استبعاد</Item>		
+		
+		<Item English_Text = "Theme" ID = "2092">المظهر</Item>
+		<Item English_Text = "About Theme" ID = "2094">حول المظهر</Item>		
+		
+		<Item English_Text = "Popup Position" ID = "2100">موضع النافذة المنبثقة</Item>
+		<Item English_Text = "Display Font" ID = "2101">خط العرض</Item>
+		<Item English_Text = "Database Path" ID = "2099">مسار قاعدة البيانات</Item>		
+		
+		<Item English_Text = "Environment Variables" ID = "2165">متغيرات البيئة</Item>		
+		
+		<Item English_Text = "Default Font" ID = "2031">الخط الافتراضي</Item>		
+		
+		<Item English_Text = "Advanced" ID = "2124">متقدم</Item>
+	</Ditto_Options_General>
+	<Ditto_Options_Supported_Types>
+		<Item English_Text = "Add" ID = "1015">إضافة</Item>
+		<Item English_Text = "Delete" ID = "1016">حذف</Item>
+		<Item English_Text = "Supported Types" ID = "-1" PropertyPage = "true">الأنواع المدعومة</Item>		
+		
+		//New item added 12/17/16
+		<Item English_Text = "Current Clipboard Types" ID = "2128">أنواع الحافظة الحالية</Item>
+		<Item English_Text = "Primary Clipboard Types" ID = "2145">أنواع الحافظة الأولية</Item>
+		<Item English_Text = "Custom Clipboard Type" ID = "2130">نوع حافظة مخصص</Item>		
+		
+	</Ditto_Options_Supported_Types>
+	<Ditto_Options_Shortcuts>
+		<Item English_Text = "Activate Ditto" ID = "2048">تفعيل Ditto</Item>
+		<Item English_Text = "Win" ID = "2035">Win</Item>
+		<Item English_Text = "Named Copy" ID = "2049">نسخ مسمّى</Item>
+		<Item English_Text = "Win" ID = "2036">Win</Item>
+		<Item English_Text = "Global Hot Keys for Last Ten Items Copied" ID = "2051">اختصارات عامة لآخر عشرة عناصر منسوخة</Item>
+		<Item English_Text = "Send Paste (Otherwise it will just load the item on the clipboard)" ID = "1042">إرسال اللصق (وإلا فسيتم فقط تحميل العنصر في الحافظة)</Item>
+		<Item English_Text = "Position 1" ID = "2052">الموضع 1</Item>
+		<Item English_Text = "Position 2" ID = "2053">الموضع 2</Item>
+		<Item English_Text = "Position 3" ID = "2054">الموضع 3</Item>
+		<Item English_Text = "Position 4" ID = "2055">الموضع 4</Item>
+		<Item English_Text = "Position 5" ID = "2056">الموضع 5</Item>
+		<Item English_Text = "Position 6" ID = "2057">الموضع 6</Item>
+		<Item English_Text = "Position 7" ID = "2058">الموضع 7</Item>
+		<Item English_Text = "Position 8" ID = "2059">الموضع 8</Item>
+		<Item English_Text = "Position 9" ID = "2060">الموضع 9</Item>
+		<Item English_Text = "Position 10" ID = "2061">الموضع 10</Item>
+		<Item English_Text = "Win" ID = "2042">Win</Item>
+		<Item English_Text = "Win" ID = "2043">Win</Item>
+		<Item English_Text = "Win" ID = "2044">Win</Item>
+		<Item English_Text = "Win" ID = "2045">Win</Item>
+		<Item English_Text = "Win" ID = "2046">Win</Item>
+		<Item English_Text = "Win" ID = "2037">Win</Item>
+		<Item English_Text = "Win" ID = "2038">Win</Item>
+		<Item English_Text = "Win" ID = "2039">Win</Item>
+		<Item English_Text = "Win" ID = "2040">Win</Item>
+		<Item English_Text = "Win" ID = "2041">Win</Item>
+		<Item English_Text = "Check the 'Win' Button to include the windows keyboard key in your hot key." ID = "2050">حدد زر 'Win' لتضمين مفتاح Windows في لوحة المفاتيح ضمن الاختصار الخاص بك.</Item>
+		<Item English_Text = "Keyboard Shortcuts" ID = "-1" PropertyPage = "true">اختصارات لوحة المفاتيح</Item>		
+		
+		//New item added in 3.15.1 8/18/07
+		<Item English_Text = "Send custom strokes Per Application" ID = "2091">إرسال تسلسلات مفاتيح مخصصة لكل تطبيق</Item>		
+		
+		//Added 1/10/15
+		<Item English_Text = "Move clips to the top of the list on paste" ID = "1043">نقل المقاطع إلى أعلى القائمة عند اللصق</Item>		
+		
+		//Added 12/17/16
+		<Item English_Text = "Activate Ditto" ID = "2064">تفعيل Ditto</Item>
+		<Item English_Text = "Activate Ditto" ID = "2066">تفعيل Ditto</Item>		
+		
+		<Item English_Text = "Win" ID = "2063">Win</Item>
+		<Item English_Text = "Win" ID = "2065">Win</Item>
+		<Item English_Text = "Save Current Clipboard" ID = "2062">حفظ الحافظة الحالية</Item>
+		<Item English_Text = "Win" ID = "2047">Win</Item>		
+		
+		<Item English_Text = "Use currently selected group in Ditto's UI for last ten copies" ID = "1044">استخدام المجموعة المحددة حاليًا في واجهة Ditto لآخر عشرة نسخ</Item>		
+		
+		<Item English_Text = "Copy And Save Current Clipboard" ID = "2068">نسخ وحفظ الحافظة الحالية</Item>		
+		
+	</Ditto_Options_Shortcuts>
+	<Ditto_Options_Friends>
+		<Item English_Text = "When you receive a sent copy if their ip or computer name is in this list then it will be put on the clipboard.  Otherwise it will be in the saved clips to use at a later time." ID = "2052">عند استلام نسخة مُرسلة، إذا كان عنوان IP أو اسم الكمبيوتر الخاص بها ضمن هذه القائمة فسيتم وضعها في الحافظة. خلاف ذلك ستوجد في المقاطع المحفوظة للاستخدام لاحقًا.</Item>
+		<Item English_Text = "IP/Computer Names seperated by commas" ID = "2053">عناوين IP/أسماء الكمبيوتر مفصولة بفواصل</Item>
+		<Item English_Text = "Disable Receiving Clips" ID = "2026">تعطيل استلام المقاطع</Item>
+		<Item English_Text = "Group Password" ID = "2054">كلمة مرور المجموعة</Item>
+		<Item English_Text = "If you are receiving clips from computers where your group password does not match, enter additional group passwords separated by commas" ID = "2055">إذا كنت تستقبل مقاطع من أجهزة كمبيوتر لا تطابق كلمة مرور مجموعتك، فأدخل كلمات مرور مجموعات إضافية مفصولة بفواصل</Item>
+		<Item English_Text = "Receive Passwords" ID = "2056">كلمات مرور الاستقبال</Item>
+		<Item English_Text = "If Send All Copies is selected then all copies from this computer will be sent to the other computer.  If that is not selected then it will just be in the right click menu to send a copy to that computer." ID = "2057">إذا تم تحديد إرسال جميع النسخ فسيتم إرسال جميع النسخ من هذا الكمبيوتر إلى الكمبيوتر الآخر. وإذا لم يتم تحديده فسيظهر خيار إرسال نسخة إلى ذلك الكمبيوتر في قائمة النقر بزر الماوس الأيمن فقط.</Item>
+		<Item English_Text = "Log Send Receive Commands" ID = "1042">تسجيل أوامر الإرسال والاستقبال</Item>
+		<Item English_Text = "Friends" ID = "-1" PropertyPage = "true">الأصدقاء</Item>		
+		
+			
+		//Added in 12-17-16
+		<Item English_Text = "Request using IP Address" ID = "2127">الطلب باستخدام عنوان IP</Item>
+		<Item English_Text = "Request using Host Name" ID = "2129">الطلب باستخدام اسم المضيف</Item>
+		<Item English_Text = "Remote Files" ID = "2128">ملفات بعيدة</Item>
+			
+	</Ditto_Options_Friends>
+	<Ditto_Options_Friends_Detail>
+		<Item English_Text = "Send All Copies to this friend" ID = "1015">إرسال جميع النسخ إلى هذا الصديق</Item>
+		<Item English_Text = "IP/Name" ID = "2052">IP/الاسم</Item>
+		<Item English_Text = "Description" ID = "2053">الوصف</Item>
+		<Item English_Text = "Friend Details" ID = "-1">تفاصيل الصديق</Item>
+	</Ditto_Options_Friends_Detail>
+	<Ditto_Options_Stats>
+		<Item English_Text = "Odometer" ID = "2052">العداد</Item>
+		<Item English_Text = "Trip Odometer" ID = "2053">عداد الرحلة</Item>
+		<Item English_Text = "Copies" ID = "2054">النسخ</Item>
+		<Item English_Text = "Pastes" ID = "2055">عمليات اللصق</Item>
+		<Item English_Text = "Copies" ID = "2056">النسخ</Item>
+		<Item English_Text = "Pastes" ID = "2057">عمليات اللصق</Item>
+		<Item English_Text = "Reset" ID = "1006">إعادة تعيين</Item>
+		<Item English_Text = "Saved Copies" ID = "2058">النسخ المحفوظة</Item>
+		<Item English_Text = "Saved Copy Data" ID = "2059">بيانات النسخ المحفوظة</Item>
+		<Item English_Text = "Remove All" ID = "1013">إزالة الكل</Item>
+		<Item English_Text = "Last Started" ID = "2060">آخر بدء تشغيل</Item>
+		<Item English_Text = "Database Size" ID = "2061">حجم قاعدة البيانات</Item>
+		<Item English_Text = "Clips Sent" ID = "2066">المقاطع المرسلة</Item>
+		<Item English_Text = "Clips received" ID = "2067">المقاطعة المستلمة</Item>
+		<Item English_Text = "Since Last Start" ID = "2068">منذ آخر بدء تشغيل</Item>
+		<Item English_Text = "Stats" ID = "-1" PropertyPage = "true">الإحصائيات</Item>
+	</Ditto_Options_Stats>
+	<Ditto_Options_Supported_Types_Add>
+		<Item English_Text = "Main Types" ID = "2052">الأنواع الرئيسية</Item>
+		<Item English_Text = "Custom Type" ID = "2053">نوع مخصص</Item>
+		<Item English_Text = "Add" ID = "1020">إضافة</Item>
+		<Item English_Text = "Currently on the Clipboard" ID = "2054">الموجود حاليًا في الحافظة</Item>
+		<Item English_Text = "Add" ID = "1019">إضافة</Item>
+		<Item English_Text = "Add" ID = "1021">إضافة</Item>
+		<Item English_Text = "Cancel" ID = "2">إلغاء</Item>
+		<Item English_Text = "Add Supported Type" ID = "-1">إضافة نوع مدعوم</Item>
+		<Item English_Text = "Current Clipboard Types" ID = "2128">أنواع الحافظة الحالية</Item>
+		<Item English_Text = "Primary Clipboard Types" ID = "2145">أنواع الحافظة الأولية</Item>
+		<Item English_Text = "Custom Clipboard Type" ID = "2130">نوع حافظة مخصص</Item>
+	</Ditto_Options_Supported_Types_Add>
+	<Ditto_Move_To_Groups>
+		<Item English_Text = "New Group" ID = "1040">مجموعة جديدة</Item>
+		<Item English_Text = "OK" ID = "1">موافق</Item>
+		<Item English_Text = "Cancel" ID = "2">إلغاء</Item>
+		<Item English_Text = "Move to Group" ID = "-1">نقل إلى مجموعة</Item>
+	</Ditto_Move_To_Groups>
+	<Ditto_String_Table>
+		<Item English_Text = "General" ID = "GeneralTitle">عام</Item>
+		<Item English_Text = "Supported Types" ID = "SupportedTypesTitle">الأنواع المدعومة</Item>
+		<Item English_Text = "Stats" ID = "StatsTitle">الإحصائيات</Item>
+		<Item English_Text = "Friends" ID = "FriendsTitle">الأصدقاء</Item>
+		<Item English_Text = "Quick Paste" ID = "QuickPasteTitle">اللصق السريع</Item>
+		<Item English_Text = "Keyboard Shortcuts" ID = "KeyboardShortcutsTitle">اختصارات لوحة المفاتيح</Item>
+		<Item English_Text = "About Ditto" ID = "AboutTitle">حول Ditto</Item>
+		<Item English_Text = "Error Opening Database." ID = "Error_Opening_Database">خطأ في فتح قاعدة البيانات.</Item>
+		<Item English_Text = "Unable to initialize DAO/Jet db engine.\nSelect YES to download DAO from http://ditto-cp.sourceforge.net/dao_setup.exe\n\nRestart Ditto after installation of DAO." ID = "Error_Init_Dao">تعذر تهيئة محرك قاعدة البيانات DAO/Jet.\nحدد نعم لتنزيل DAO من http://ditto-cp.sourceforge.net/dao_setup.exe\n\nأعد تشغيل Ditto بعد تثبيت DAO.</Item>
+		<Item English_Text = "Unrecognized Database Format" ID = "Database_Format">تنسيق قاعدة بيانات غير معروف</Item>
+		<Item English_Text = "the file will be renamed" ID = "File_Renamed">سيتم إعادة تسمية الملف</Item>
+		<Item English_Text = "and a new database will be created" ID = "New_Database">وسيتم إنشاء قاعدة بيانات جديدة</Item>
+		<Item English_Text = "Updates available for Ditto.\nVisit ditto-cp.sourceforge.net for details\n\nRunning Version" ID = "Updates_Available">يتوفر تحديث لبرنامج Ditto.\nزر ditto-cp.sourceforge.net للاطلاع على التفاصيل\n\nالإصدار الحالي</Item>
+		<Item English_Text = "Update Version" ID = "Update_Version">تحديث الإصدار</Item>
+		<Item English_Text = "Download updated version?" ID = "Download_Update">تنزيل الإصدار المحدّث؟</Item>			
+		<Item English_Text = "No updates available" ID = "No_Updates">لا تتوفر تحديثات</Item>			
+		<Item English_Text = "This will remove all Copy Entries!\n\nContinue?" ID = "Remove_All">سيؤدي هذا إلى إزالة جميع إدخالات النسخ!\n\nمتابعة؟</Item>
+		<Item English_Text = "Disconnect from Clipboard" ID = "Disconnect_Clipboard">قطع الاتصال بالحافظة</Item>
+		<Item English_Text = "Connect to Clipboard" ID = "Connect_Clipboard">الاتصال بالحافظة</Item>
+		<Item English_Text = "Unable to initialize DAO/Jet db engine.  DAO will now be installed.\n\nRestart Ditto after installation of DAO." ID = "Error_Init_Dao_Intall">تعذر تهيئة محرك قاعدة البيانات DAO/Jet. سيتم تثبيت DAO الآن.\n\nأعد تشغيل Ditto بعد تثبيت DAO.</Item>
+		<Item English_Text = "NO TARGET" ID = "No_Target">لا يوجد هدف</Item>		
+		
+		//New strings added in 3.6 6-9-06
+		<Item English_Text = "Prompt when deleting clips" ID = "2039">التأكيد عند حذف المقاطع</Item>
+		<Item English_Text = "Delete Selected Clips?" ID = "Delete_Clip">حذف المقاطع المحددة؟</Item>
+		<Item English_Text = "Error importing exported clip" ID = "Error_Importing">خطأ في استيراد المقطع المُصدَّر</Item>
+		<Item English_Text = "Error parsing exported clip" ID = "Error_Parsing">خطأ في تحليل المقطع المُصدَّر</Item>
+		<Item English_Text = "Clip placed on clipboard" ID = "Importing_Good">تم وضع المقطع في الحافظة</Item>
+		<Item English_Text = "Successfully imported" ID = "Import_Successfully">تم الاستيراد بنجاح</Item>
+		<Item English_Text = "clip" ID = "Clip">مقطع</Item>
+		<Item English_Text = "clips" ID = "Clips">مقاطع</Item>
+		<Item English_Text = "Update clip description on save?" ID = "Update_Desc">تحديث وصف المقطع عند الحفظ؟</Item>
+		<Item English_Text = "New Clip" ID = "New_Clip">مقطع جديد</Item>
+		<Item English_Text = "Save" ID = "Save">حفظ</Item>
+		<Item English_Text = "Save All" ID = "Save_All">حفظ الكل</Item>
+		<Item English_Text = "Close Current Tab" ID = "Close">إغلاق التبويب الحالي</Item>
+		<Item English_Text = "Current Item is not editable.  A clip must have one of the clip types" ID = "NotEditable">العنصر الحالي غير قابل للتحرير. يجب أن يحتوي المقطع على أحد أنواع المقاطع</Item>
+		<Item English_Text = "to be editable" ID = "Editable">ليكون قابلًا للتحرير</Item>
+		<Item English_Text = "Do you want to save changes to" ID = "SaveChanges">هل تريد حفظ التغييرات على</Item>
+		<Item English_Text = "Error saving clip" ID = "ErrorSaving">خطأ في حفظ المقطع</Item>
+		<Item English_Text = "New" ID = "New">جديد</Item>
+		<Item English_Text = "Save, Close and place on clipboard" ID = "Save_Close">حفظ وإغلاق ووضع في الحافظة</Item>
+		<Item English_Text = "Ditto Edit" ID = "Ditto_Edit">تحرير Ditto</Item>
+		<Item English_Text = "Ditto - Named Paste" ID = "Named_Paste_Title">Ditto - لصق مسمّى</Item>
+		<Item English_Text = "Error loading data" ID = "Named_Paste_Error1">خطأ في تحميل البيانات</Item>
+		<Item English_Text = "Error finding clip with QuickPaste Text of" ID = "Named_Paste_Error2">خطأ في العثور على المقطع بنص اللصق السريع</Item>
+		<Item English_Text = "Exception finding the clip" ID = "Named_Paste_Error3">استثناء أثناء العثور على المقطع</Item>
+		<Item English_Text = "Ditto - Named Copy" ID = "Named_Copy_Title">Ditto - نسخ مسمّى</Item>
+		<Item English_Text = "Error saving Named Copy to Database" ID = "Named_Copy_Error1">خطأ في حفظ النسخ المسمى في قاعدة البيانات</Item>
+		<Item English_Text = "Exception saving Named Copy" ID = "Named_Copy_Error2">استثناء أثناء حفظ النسخ المسمى</Item>
+		<Item English_Text = "Ditto did not receive a copy" ID = "Named_Copy_Error3">لم يستلم Ditto أي نسخة</Item> 
+		
+		//New strings added in 3.17 2-28-10
+		<Item English_Text = "Add-Ins" ID = "Add_Ins">الإضافات</Item> 
+		
+		<Item English_Text = "Copy Buffers" ID = "CopyBuffers">نواقل النسخ</Item>		
+		
+		<Item English_Text = "Search Options" ID = "SearchOptionsTooltip">خيارات البحث</Item>
+		<Item English_Text = "Groups" ID = "GroupsTooltip">المجموعات</Item>		
+		
+		//New strings added in 3.17 2-28-10
+		<Item English_Text = "Search" ID = "Search">بحث</Item>
+		<Item English_Text = "Send All Copies" ID = "Send_All_Copies">إرسال جميع النسخ</Item>
+        <Item English_Text = "IP/Name" ID = "IP_Name">IP/الاسم</Item>
+        <Item English_Text = "Descriptions" ID = "Descriptions">الأوصاف</Item>		
+		
+		<Item English_Text = "Quick Paste Keyboard" ID = "QuickPasteKeyboardTitle">لوحة مفاتيح اللصق السريع</Item>		
+		
+		<Item English_Text = "Hot Key" ID = "QPHotKey">اختصار</Item>
+		<Item English_Text = "Command" ID = "QPCommand">أمر</Item>		
+		
+		//ID changed from "top_most"
+		<Item English_Text = "[Always on top]" ID = "top_window">[دائمًا في المقدمة]</Item>		
+		
+		<Item English_Text = "[Disconnected]" ID = "disconnected">[غير متصل]</Item>
+		<Item English_Text = "Ditto is running minimized, Ditto can be opened by hot keys or by clicking the task tray icon" ID = "StartuMsg">برنامج Ditto يعمل مصغرًا، ويمكن فتحه بواسطة الاختصارات أو بالنقر على أيقونة صينية النظام</Item>
+		<Item English_Text = "There are no results for" ID = "NoSearchResults">لا توجد نتائج لـ</Item>
+		<Item English_Text = "Warning this can take quite a long time and require up to double the hard drive space as your current database size, Continue?" ID = "CompactRepairWarning">تحذير: قد تستغرق هذه العملية وقتًا طويلًا وتتطلب مساحة على القرص الصلب تصل إلى ضعف حجم قاعدة البيانات الحالية، متابعة؟</Item>
+		<Item English_Text = "Prompt For Name" ID = "prompt_for_name">طلب الاسم</Item>
+		<Item English_Text = "(Follow windows light/dark themes)" ID = "FollowWindowsTheme">(اتبع سمة Windows الفاتحة/الداكنة)</Item>		
+		
+		<Item English_Text = "Backing up database" ID = "BackupDbMsg">نسخ قاعدة البيانات احتياطيًا</Item>
+		<Item English_Text = "Restoring database" ID = "RestoreDbMsg">استعادة قاعدة البيانات</Item>		
+		
+		<Item English_Text = "Ditto was unable to open its database, waiting until it can be opened. Update the path in Options if needed. Path: " ID = "StartupNoDbMsg">تعذر على Ditto فتح قاعدة البيانات الخاصة به، وسيتم الانتظار حتى يمكن فتحها. حدّث المسار في الخيارات إذا لزم الأمر. المسار: </Item>				
+		
+		<Item English_Text = "At Caret" ID = "AtCaret">عند مؤشر الكتابة</Item>
+		<Item English_Text = "At Cursor" ID = "AtCursor">عند المؤشر</Item>
+		<Item English_Text = "At Previous Position" ID = "AtPreviousPosition">عند الموضع السابق</Item>		
+		
+	</Ditto_String_Table>
+	<Ditto_Options_Sheet>
+		<Item English_Text = "OK" ID = "1">موافق</Item>
+		<Item English_Text = "Cancel" ID = "2">إلغاء</Item>
+		<Item English_Text = "Apply" ID = "12321">تطبيق</Item>
+	</Ditto_Options_Sheet>
+	<Ditto_Tray_Icon_Menu>
+		<Item English_Text = "Show Quick Paste" ID = "32773">إظهار اللصق السريع</Item>
+		<Item English_Text = "Options" ID = "32771">خيارات</Item>
+		<Item English_Text = "Help" ID = "32843">المساعدة</Item>
+		<Item English_Text = "Exit" ID = "32772">خروج</Item>
+
+		//New strings added in 3.6 6-9-06
+		<Item English_Text = "Import" ID = "32854">استيراد</Item>
+		<Item English_Text = "New Clip" ID = "32868">مقطع جديد</Item>
+		
+		//Added 12/10/11
+		<Item English_Text = "Global Hot Keys" ID = "32872">اختصارات عامة</Item>		
+		
+		//Added 1/10/15
+		<Item English_Text = "Delete Clip Data" ID = "32886">حذف بيانات المقاطع</Item>		
+		
+		//Added 12/17/16
+		<Item English_Text = "Fixup Sticky Clip Order" ID = "32909">إصلاح ترتيب المقاطع الثابتة</Item>		
+		<Item English_Text = "Save Current Clipboard" ID = "32904">حفظ الحافظة الحالية</Item>		
+		
+		<Item English_Text = "Show Startup Message" ID = "32959">إظهار رسالة بدء التشغيل</Item>		
+		
+		<Item English_Text = "Backup Database" ID = "32960">نسخ قاعدة البيانات احتياطيًا</Item>
+		<Item English_Text = "Restore Database" ID = "32961">استعادة قاعدة البيانات</Item>		
+		
+		<Item English_Text = "Delete All Non Used Clips" ID = "32969">حذف جميع المقاطع غير المستخدمة</Item>		
+		
+	</Ditto_Tray_Icon_Menu>
+
+	//Added in 9-11-09
+	<Ditto_Options_CopyBuffers>
+		<Item English_Text = "Copy Buffer 1" ID = "2088">ناقل النسخ 1</Item>
+		<Item English_Text = "Copy" ID = "2079">نسخ</Item>
+		<Item English_Text = "Paste" ID = "2080">لصق</Item>
+		<Item English_Text = "Cut" ID = "2081">قص</Item>
+		<Item English_Text = "Play Sound on Copy" ID = "1042">تشغيل صوت عند النسخ</Item>
+		<Item English_Text = "Win" ID = "2085">Win</Item>
+		<Item English_Text = "Win" ID = "2086">Win</Item>
+		<Item English_Text = "Win" ID = "2087">Win</Item>		
+		
+		<Item English_Text = "Copy Buffer 2" ID = "2098">ناقل النسخ 2</Item>
+		<Item English_Text = "Copy" ID = "2093">نسخ</Item>
+		<Item English_Text = "Paste" ID = "2094">لصق</Item>
+		<Item English_Text = "Cut" ID = "2097">قص</Item>
+		<Item English_Text = "Play Sound on Copy" ID = "1043">تشغيل صوت عند النسخ</Item>
+		<Item English_Text = "Win" ID = "2090">Win</Item>
+		<Item English_Text = "Win" ID = "2092">Win</Item>
+		<Item English_Text = "Win" ID = "2096">Win</Item>		
+		
+		<Item English_Text = "Copy Buffer 3" ID = "2108">ناقل النسخ 3</Item>
+		<Item English_Text = "Copy" ID = "2103">نسخ</Item>
+		<Item English_Text = "Paste" ID = "2104">لصق</Item>
+		<Item English_Text = "Cut" ID = "2107">قص</Item>
+		<Item English_Text = "Play Sound on Copy" ID = "1044">تشغيل صوت عند النسخ</Item>
+		<Item English_Text = "Win" ID = "2100">Win</Item>
+		<Item English_Text = "Win" ID = "2102">Win</Item>
+		<Item English_Text = "Win" ID = "2106">Win</Item>
+	</Ditto_Options_CopyBuffers>	
+	
+	<Ditto_GlobalHotKeys>
+		<Item English_Text = "Global Hot Keys" ID = "-1">اختصارات عامة</Item>
+		<Item English_Text = "Close" ID = "2">إغلاق</Item>
+		<Item English_Text = "(Clip) " ID = "(Clip)">(مقطع) </Item>
+		<Item English_Text = "Error" ID = "Error">خطأ</Item>
+		<Item English_Text = "Yes" ID = "Yes">نعم</Item>
+		<Item English_Text = "Description" ID = "Description">الوصف</Item>
+		<Item English_Text = "HotKey" ID = "HotKey">اختصار</Item>
+		<Item English_Text = "Registered" ID = "Registered">مسجل</Item>
+	</Ditto_GlobalHotKeys>
+
+	//Added 1/10/15
+	<Ditto_Groups_Right_Click_Menu>
+		<Item English_Text = "New Sub Group" ID = "32896">مجموعة فرعية جديدة</Item>
+		<Item English_Text = "Delete Group" ID = "32897">حذف المجموعة</Item>
+		<Item English_Text = "Properties" ID = "32898">الخصائص</Item>	
+	</Ditto_Groups_Right_Click_Menu>	
+	
+	//Added 1/10/15
+	<Ditto_DeleteClipData>
+		<Item English_Text = "Delete Clip Data" ID = "-1">حذف بيانات المقاطع</Item>
+		<Item English_Text = "Each clip in Ditto is made of multiple clipboard items, all clipboard items in Ditto are listed below." ID = "2126">كل مقطع في Ditto يتكون من عناصر حافظة متعددة، وجميع عناصر الحافظة في Ditto مدرجة أدناه.</Item>
+		<Item English_Text = "Search Options" ID = "2120">خيارات البحث</Item>
+		<Item English_Text = "Title" ID = "1042">العنوان</Item>
+		<Item English_Text = "Create Date Range" ID = "1043">نطاق تاريخ الإنشاء</Item>
+		<Item English_Text = "Format" ID = "1045">التنسيق</Item>
+		<Item English_Text = "Last Used Range" ID = "1044">نطاق آخر استخدام</Item>
+		<Item English_Text = "Search" ID = "1040">بحث</Item>
+		<Item English_Text = "Database Size" ID = "2115">حجم قاعدة البيانات</Item>
+		<Item English_Text = "Selected Size" ID = "2116">الحجم المحدد</Item>
+		<Item English_Text = "Selected Count" ID = "2117">العدد المحدد</Item>
+		<Item English_Text = "Delete" ID = "2118">حذف</Item>
+		<Item English_Text = "Cancel" ID = "2">إلغاء</Item>
+		<Item English_Text = "Title" ID = "Title">العنوان</Item>
+		<Item English_Text = "Created" ID = "Created">تاريخ الإنشاء</Item>
+		<Item English_Text = "Last Used" ID = "LastUsed">آخر استخدام</Item>
+		<Item English_Text = "Format" ID = "Format">التنسيق</Item>
+		<Item English_Text = "Data Size" ID = "DataSize">حجم البيانات</Item>
+		<Item English_Text = "Quick Paste Text" ID = "QuickPasteText">نص اللصق السريع</Item>
+	</Ditto_DeleteClipData>	
+	
+	<Ditto_Options_Quick_Paste_Keyboard>
+		<Item English_Text = "Quick Paste Keyboard" ID = "-1" PropertyPage = "true">لوحة مفاتيح اللصق السريع</Item>		
+		
+		<Item English_Text = "Reset" ID = "2144">إعادة تعيين</Item>
+		<Item English_Text = "Shortcuts for selected command:" ID = "2148">اختصارات الأمر المحدد:</Item>
+		<Item English_Text = "Remove" ID = "2124">إزالة</Item>
+		<Item English_Text = "Add" ID = "2132">إضافة</Item>
+		<Item English_Text = "Enable Second Keypress" ID = "2146">تفعيل ضغطة المفاتيح الثانية</Item>
+		<Item English_Text = "First Keypress" ID = "2149">ضغطة المفاتيح الأولى</Item>
+		<Item English_Text = "Second Keypress" ID = "2147">ضغطة المفاتيح الثانية</Item>
+		<Item English_Text = "Assign" ID = "1040">تعيين</Item>		
+		
+		<Item English_Text = "Keyboard Shortcut" ID = "2127">اختصار لوحة المفاتيح</Item>
+		<Item English_Text = "Mouse Click" ID = "2130">نقرة الماوس</Item>
+		<Item English_Text = "Keyboard Shortcut" ID = "2133">اختصار لوحة المفاتيح</Item>
+		<Item English_Text = "Mouse Click" ID = "2136">نقرة الماوس</Item>
+		<Item English_Text = "Enter Key" ID = "2135">مفتاح Enter</Item>		
+		
+		<Item English_Text = "Enter Key" ID = "2137">مفتاح Enter</Item>
+		<Item English_Text = "Shift" ID = "1042">Shift</Item>
+		<Item English_Text = "Control" ID = "2139">Control</Item>
+		<Item English_Text = "Alt" ID = "2140">Alt</Item>
+		<Item English_Text = "Shift" ID = "1043">Shift</Item>
+		<Item English_Text = "Control" ID = "2142">Control</Item>
+		<Item English_Text = "Alt" ID = "2143">Alt</Item>		
+		
+		<Item English_Text = "View Full Description" ID = "1">عرض الوصف الكامل</Item>
+		<Item English_Text = "Next Full Description" ID = "2">الوصف الكامل التالي</Item>
+		<Item English_Text = "Previous Full Description" ID = "3">الوصف الكامل السابق</Item>
+		<Item English_Text = "Show Context Menu" ID = "4">إظهار قائمة السياق</Item>
+		<Item English_Text = "New Group" ID = "5">مجموعة جديدة</Item>
+		<Item English_Text = "New Group Selection" ID = "6">مجموعة تحديد جديدة</Item>
+		<Item English_Text = "Toggle On File Logging" ID = "7">تبديل تسجيل الملف</Item>
+		<Item English_Text = "Toggle OutputDebugString Logging" ID = "8">تبديل تسجيل OutputDebugString</Item>
+		<Item English_Text = "Close Window" ID = "9">إغلاق النافذة</Item>
+		<Item English_Text = "NEXTTABCONTROL" ID = "10">NEXTTABCONTROL</Item>
+		<Item English_Text = "PREVTABCONTROL" ID = "11">PREVTABCONTROL</Item>
+		<Item English_Text = "View Groups" ID = "12">عرض المجموعات</Item>
+		<Item English_Text = "New Clip" ID = "13">مقطع جديد</Item>
+		<Item English_Text = "Edit Clip" ID = "14">تحرير المقطع</Item>
+		<Item English_Text = "MODIFIER_ACTVE_SELECTIONUP" ID = "15">MODIFIER_ACTVE_SELECTIONUP</Item>
+		<Item English_Text = "MODIFIER_ACTVE_SELECTIONDOWN" ID = "16">MODIFIER_ACTVE_SELECTIONDOWN</Item>
+		<Item English_Text = "MODIFIER_ACTVE_MOVEFIRST" ID = "17">MODIFIER_ACTVE_MOVEFIRST</Item>
+		<Item English_Text = "MODIFIER_ACTVE_MOVELAST" ID = "18">MODIFIER_ACTVE_MOVELAST</Item>
+		<Item English_Text = "Cancel Filter" ID = "19">إلغاء التصفية</Item>
+		<Item English_Text = "HOMELIST" ID = "20">HOMELIST</Item>
+		<Item English_Text = "Back Group" ID = "21">رجوع إلى المجموعة</Item>
+		<Item English_Text = "Toggle Show Persistant" ID = "22">تبديل إظهار الدائم</Item>
+		<Item English_Text = "Paste Selected" ID = "23">لصق المحدد</Item>
+		<Item English_Text = "Delete Selected" ID = "24">حذف المحدد</Item>
+		<Item English_Text = "Clip Properties" ID = "25">خصائص المقطع</Item>
+		<Item English_Text = "Paste Selected Plain Text" ID = "26">لصق النص العادي للمحدد</Item>
+		<Item English_Text = "Move Clip To Group" ID = "27">نقل المقطع إلى مجموعة</Item>
+		<Item English_Text = "Option - Elevate Privleges" ID = "28">خيار - رفع الصلاحيات</Item>
+		<Item English_Text = "Option - Show In TaskBar" ID = "29">خيار - إظهار في شريط المهام</Item>
+		<Item English_Text = "Compare Selected Clips" ID = "30">مقارنة المقاطع المحددة</Item>
+		<Item English_Text = "Select Left File For Compare" ID = "31">تحديد الملف الأيسر للمقارنة</Item>
+		<Item English_Text = "Select Right File And Do Compare" ID = "32">تحديد الملف الأيمن وإجراء المقارنة</Item>
+		<Item English_Text = "Export To Text File" ID = "33">تصدير إلى ملف نصي</Item>
+		<Item English_Text = "Export To QR Code" ID = "34">تصدير إلى رمز QR</Item>
+		<Item English_Text = "Export To Google Translate" ID = "35">تصدير إلى Google Translate</Item>
+		<Item English_Text = "Export To Image File" ID = "36">تصدير إلى ملف صورة</Item>
+		<Item English_Text = "Save Current Clipboard" ID = "37">حفظ الحافظة الحالية</Item>
+		<Item English_Text = "Move Clip Up" ID = "38">نقل المقطع للأعلى</Item>
+		<Item English_Text = "Move Clip Down" ID = "39">نقل المقطع للأسفل</Item>
+		<Item English_Text = "Move Clip Top" ID = "40">نقل المقطع إلى الأعلى</Item>
+		<Item English_Text = "Filter On Selected Clip" ID = "41">تصفية حسب المقطع المحدد</Item>
+		<Item English_Text = "Paste Upper Case" ID = "42">لصق بحروف كبيرة</Item>
+		<Item English_Text = "Paste Lower Case" ID = "43">لصق بحروف صغيرة</Item>
+		<Item English_Text = "Paste Capitalize" ID = "44">لصق بتكبير الأحرف الأولى</Item>
+		<Item English_Text = "Paste Sentence Case" ID = "45">لصق بحالة الجملة</Item>
+		<Item English_Text = "Paste Remove Line Feeds" ID = "46">لصق مع إزالة فواصل الأسطر</Item>
+		<Item English_Text = "Paste Add One Line Feed" ID = "47">لصق مع إضافة سطر جديد واحد</Item>
+		<Item English_Text = "Paste Add Two Line Feeds" ID = "48">لصق مع إضافة سطرين جديدين</Item>
+		<Item English_Text = "Paste Typoglycemia" ID = "49">لصق Typoglycemia</Item>
+		<Item English_Text = "Send to friend 1" ID = "50">إرسال إلى الصديق 1</Item>
+		<Item English_Text = "Send to friend 2" ID = "51">إرسال إلى الصديق 2</Item>
+		<Item English_Text = "Send to friend 3" ID = "52">إرسال إلى الصديق 3</Item>
+		<Item English_Text = "Send to friend 4" ID = "53">إرسال إلى الصديق 4</Item>
+		<Item English_Text = "Send to friend 5" ID = "54">إرسال إلى الصديق 5</Item>
+		<Item English_Text = "Send to friend 6" ID = "55">إرسال إلى الصديق 6</Item>
+		<Item English_Text = "Send to friend 7" ID = "56">إرسال إلى الصديق 7</Item>
+		<Item English_Text = "Send to friend 8" ID = "57">إرسال إلى الصديق 8</Item>
+		<Item English_Text = "Send to friend 9" ID = "58">إرسال إلى الصديق 9</Item>
+		<Item English_Text = "Send to friend 10" ID = "59">إرسال إلى الصديق 10</Item>
+		<Item English_Text = "Send to friend 11" ID = "60">إرسال إلى الصديق 11</Item>
+		<Item English_Text = "Send to friend 12" ID = "61">إرسال إلى الصديق 12</Item>
+		<Item English_Text = "Send to friend 13" ID = "62">إرسال إلى الصديق 13</Item>
+		<Item English_Text = "Send to friend 14" ID = "63">إرسال إلى الصديق 14</Item>
+		<Item English_Text = "Send to friend 15" ID = "64">إرسال إلى الصديق 15</Item>
+		<Item English_Text = "Paste Position 1" ID = "65">لصق في الموضع 1</Item>
+		<Item English_Text = "Paste Position 2" ID = "66">لصق في الموضع 2</Item>
+		<Item English_Text = "Paste Position 3" ID = "67">لصق في الموضع 3</Item>
+		<Item English_Text = "Paste Position 4" ID = "68">لصق في الموضع 4</Item>
+		<Item English_Text = "Paste Position 5" ID = "69">لصق في الموضع 5</Item>
+		<Item English_Text = "Paste Position 6" ID = "70">لصق في الموضع 6</Item>
+		<Item English_Text = "Paste Position 7" ID = "71">لصق في الموضع 7</Item>
+		<Item English_Text = "Paste Position 8" ID = "72">لصق في الموضع 8</Item>
+		<Item English_Text = "Paste Position 9" ID = "73">لصق في الموضع 9</Item>
+		<Item English_Text = "Paste Position 10" ID = "74">لصق في الموضع 10</Item>
+		<Item English_Text = "Option - Show text for first ten copy hot keys" ID = "75">خيار - إظهار نص أول عشرة اختصارات نسخ</Item>
+		<Item English_Text = "Option - Show indicator a clip has been pasted" ID = "76">خيار - إظهار مؤشر عند لصق مقطع</Item>
+		<Item English_Text = "Toggle Last Group Toggle" ID = "77">تبديل آخر مجموعة</Item>
+		<Item English_Text = "Make Top Sticky Clip" ID = "78">جعل المقطع العلوي ثابتًا</Item>
+		<Item English_Text = "Make Last Sticky Clip" ID = "79">جعل آخر مقطع ثابتًا</Item>
+		<Item English_Text = "Remove Sticky Setting" ID = "80">إزالة إعداد الثبات</Item>
+		<Item English_Text = "Paste Add Current Time" ID = "81">لصق مع إضافة الوقت الحالي</Item>
+		<Item English_Text = "Import Clip" ID = "82">استيراد مقطع</Item>
+		<Item English_Text = "Global HotKeys" ID = "83">الاختصارات العامة</Item>
+		<Item English_Text = "Delete Clip Data" ID = "84">حذف بيانات المقاطع</Item>
+		<Item English_Text = "Replace Top Sticky Clip" ID = "85">استبدال المقطع الثابت العلوي</Item>
+		<Item English_Text = "Prompt send to friend" ID = "86">التأكيد قبل الإرسال إلى صديق</Item>
+		<Item English_Text = "Save copied file (cf_hdrop) contents into Ditto" ID = "87">حفظ محتويات الملف المنسوخ (cf_hdrop) في Ditto</Item>
+		<Item English_Text = "Toggle clipboard connection" ID = "88">تبديل اتصال الحافظة</Item>
+		<Item English_Text = "Move Selection Up" ID = "89">نقل التحديد للأعلى</Item>
+		<Item English_Text = "Move Selection Down" ID = "90">نقل التحديد للأسفل</Item>
+		<Item English_Text = "Toggle Description Word Wrap" ID = "91">تبديل التفاف الكلمات في الوصف</Item>
+		<Item English_Text = "Apply Last Search" ID = "92">تطبيق آخر بحث</Item>
+		<Item English_Text = "Toggle Search Method" ID = "93">تبديل طريقة البحث</Item>
+		<Item English_Text = "Move Clip Last" ID = "95">نقل المقطع إلى النهاية</Item>
+		<Item English_Text = "Paste, Don't Change Clip Order" ID = "96">لصق دون تغيير ترتيب المقاطع</Item>
+		<Item English_Text = "Paste, Trim White Space" ID = "97">لصق مع إزالة المسافات الزائدة</Item>
+		<Item English_Text = "Set Transparency None" ID = "98">تعيين الشفافية: بدون</Item>
+		<Item English_Text = "Set Transparency 5%" ID = "99">تعيين الشفافية 5%</Item>
+		<Item English_Text = "Set Transparency 10%" ID = "100">تعيين الشفافية 10%</Item>
+		<Item English_Text = "Set Transparency 15%" ID = "101">تعيين الشفافية 15%</Item>
+		<Item English_Text = "Set Transparency 20%" ID = "102">تعيين الشفافية 20%</Item>
+		<Item English_Text = "Set Transparency 25%" ID = "103">تعيين الشفافية 25%</Item>
+		<Item English_Text = "Set Transparency 30%" ID = "104">تعيين الشفافية 30%</Item>
+		<Item English_Text = "Set Transparency 35%" ID = "105">تعيين الشفافية 35%</Item>
+		<Item English_Text = "Set Transparency 40%" ID = "106">تعيين الشفافية 40%</Item>
+		<Item English_Text = "Prompt send to friend" ID = "107">التأكيد قبل الإرسال إلى صديق</Item>
+		<Item English_Text = "Increase Transparency %" ID = "108">زيادة نسبة الشفافية %</Item>
+		<Item English_Text = "Decrease Transparency %" ID = "109">تقليل نسبة الشفافية %</Item>
+		<Item English_Text = "EMail, Content In Body" ID = "110">بريد إلكتروني، المحتوى في نص الرسالة</Item>
+		<Item English_Text = "EMail, Clip Export As Attachment" ID = "111">بريد إلكتروني، تصدير المقطع كمرفق</Item>
+		<Item English_Text = "EMail, Content As Attachment" ID = "112">بريد إلكتروني، المحتوى كمرفق</Item>
+		<Item English_Text = "Gmail" ID = "113">Gmail</Item>
+		<Item English_Text = "Slugify" ID = "114">Slugify</Item>
+		<Item English_Text = "Invert Case" ID = "115">عكس حالة الأحرف</Item>
+		<Item English_Text = "Copy Selection" ID = "116">نسخ التحديد</Item>
+		<Item English_Text = "Force Close Window" ID = "117">إجبار إغلاق النافذة</Item>
+		<Item English_Text = "Refresh List" ID = "118">تحديث القائمة</Item>
+		<Item English_Text = "Delete all non used clips" ID = "119">حذف جميع المقاطع غير المستخدمة</Item>
+		<Item English_Text = "Show System Context Menu" ID = "120">إظهار قائمة سياق النظام</Item>
+		<Item English_Text = "Set Drag File Name" ID = "121">تحديد اسم ملف السحب</Item>
+		<Item English_Text = "Paste CamelCase" ID = "122">لصق CamelCase</Item>
+		<Item English_Text = "Paste Multiple Images Horizontally" ID = "123">لصق صور متعددة أفقيًا</Item>
+		<Item English_Text = "Paste Multiple Images Vertically" ID = "124">لصق صور متعددة عموديًا</Item>
+
+	</Ditto_Options_Quick_Paste_Keyboard>	
+	
+</Ditto_Language_File>
